@@ -1,0 +1,260 @@
+﻿{
+  "nav": {
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto",
+    "hire": "Contratar"
+  },
+  "hero": {
+    "badge": "Disponible para Freelance",
+    "greeting": "Hola, soy",
+    "name": "Ahmed Samir",
+    "title": "Desarrollador Frontend",
+    "subtitle": "Desarrollador JS Full-Stack",
+    "description": "Construyo aplicaciones web modernas con React, Vue, Angular, Next.js y más. Desde interfaces pixel-perfect hasta plataformas completas con autenticación, bases de datos y despliegues reales.",
+    "cta_primary": "Ver Mi Trabajo",
+    "cta_secondary": "Descargar CV",
+    "stat_projects": "Proyectos Entregados",
+    "stat_experience": "Años de Experiencia",
+    "stat_technologies": "Tecnologías"
+  },
+  "timeline": {
+    "title": "Mi Trayectoria",
+    "subtitle": "De graduado en turismo a desarrollador full-stack, cada paso me formó.",
+    "items": [
+      { "year": "2020", "title": "Profesional en Turismo", "description": "Trabajé en roles de coordinación turística y atención al cliente. Desarrollé habilidades de comunicación y gestión que ahora forman mi manera de pensar en la experiencia de usuario.", "icon": "graduation" },
+      { "year": "2021", "title": "Descubrí el Desarrollo Web", "description": "Empecé a aprender HTML, CSS y JavaScript. Me enamoré de crear cosas que viven en la web.", "icon": "lightbulb" },
+      { "year": "2022", "title": "Desarrollador React", "description": "Me sumergí en React, construyendo UIs basadas en componentes. Aprendí gestión de estado, hooks y patrones modernos.", "icon": "atom" },
+      { "year": "2023", "title": "Next.js y TypeScript", "description": "Adopté Next.js para capacidades SSR/SSG. TypeScript se convirtió en mi estándar para código seguro y escalable.", "icon": "rocket" },
+      { "year": "2023", "title": "Proyectos Full-Stack", "description": "Construí apps del mundo real: plataformas de comercio electrónico, dashboards multilingüe, sistemas de autenticación.", "icon": "wrench" },
+      { "year": "2024", "title": "Trayectoria Freelance", "description": "Comencé a entregar soluciones frontend premium para clientes. Enfocado en rendimiento, SEO y UI/UX moderno.", "icon": "briefcase" }
+    ]
+  },
+  "why": {
+    "title": "Por Qué Trabajar Conmigo",
+    "subtitle": "No solo escribo código. Diseño experiencias que tus usuarios recordarán.",
+    "features": [
+      { "title": "Rendimiento Primero", "description": "Tiempos de carga rápidos, activos optimizados y renderizado eficiente están integrados desde el día uno, no parcheados al final." },
+      { "title": "UI Pixel-Perfect", "description": "Me obsesiono con los detalles, espaciado, tipografía, microinteracciones. La diferencia entre bueno y excepcional." },
+      { "title": "SEO Optimizado", "description": "Renderizado del lado del servidor, HTML semántico, optimización de meta. Tu sitio clasificará y rendirá." },
+      { "title": "Listo para Multilingüe", "description": "Soporte RTL, arquitectura i18n, cambio de idioma fluido. Construido para audiencias globales." },
+      { "title": "Sistemas de Auth Seguros", "description": "NextAuth, JWT, control de acceso por roles. La seguridad no es una ocurrencia tardía, es arquitectura central." },
+      { "title": "Arquitectura Limpia", "description": "Componentes reutilizables, TypeScript, principios de código limpio. Sistemas mantenibles que escalan." }
+    ]
+  },
+  "stack": {
+    "title": "Stack Tecnológico",
+    "subtitle": "Herramientas que uso para crear experiencias web premium"
+  },
+  "projects": {
+    "title": "Proyectos Destacados",
+    "subtitle": "Aplicaciones del mundo real con impacto real",
+    "view_case_study": "Caso de Estudio",
+    "view_live": "Demo en Vivo",
+    "view_github": "GitHub",
+    "items": [
+      {
+        "title": "Proccoli",
+        "subtitle": "E-Commerce de Alimentos Orgánicos",
+        "description": "Una plataforma de comercio electrónico completa para alimentos orgánicos con catálogo de productos, carrito, autenticación Google, lista de deseos, temporizador de ofertas y panel de administración completo.",
+        "problem": "Se necesitaba una tienda online moderna y de alto rendimiento para alimentos orgánicos que gestionara autenticación segura con Google, gestión de productos vía panel admin y una experiencia de compra móvil impecable.",
+        "solution": "Construida con Next.js App Router para SSR, NextAuth para Google OAuth y autenticación por email, Redux para el carrito, Swiper para carruseles de productos, y Tailwind CSS para un diseño completamente responsivo.",
+        "features": ["Catálogo con filtros de categorías", "Carrito y checkout", "Google OAuth + auth email/contraseña", "Panel de administración y gestión de productos", "Lista de deseos", "Temporizador de ofertas especiales", "Carruseles Swiper de productos", "Diseño totalmente responsivo"],
+        "challenges": "Sincronizar el estado del carrito Redux con los Server Components de Next.js manteniendo el panel admin seguro y solo accesible a usuarios con privilegios.",
+        "results": "En vivo en proccoli.netlify.app, totalmente responsivo en todos los dispositivos con inicio de sesión Google fluido y flujo completo de gestión de productos.",
+        "tags": ["Next.js", "Tailwind CSS", "Redux", "Swiper", "NextAuth", "TypeScript"],
+        "color": "#10b981",
+        "liveUrl": "https://proccoli.netlify.app/en",
+        "githubUrl": "https://github.com/ahmed27698/Organic-Food"
+      },
+      {
+        "title": "APEX FITNESS",
+        "subtitle": "Sitio Web Premium de Gym y Fitness",
+        "description": "Una plataforma fitness rica en contenido con 20+ páginas, 6 temas en vivo, soporte RTL completo en árabe, animaciones GSAP ScrollTrigger, carrito, lista de deseos, calculadora BMI y más.",
+        "problem": "Una marca de gimnasio necesitaba un sitio web premium para mostrar entrenadores, clases, horarios y productos, sirviendo a audiencias en inglés y árabe con layouts RTL correctos y una experiencia animada de alto nivel.",
+        "solution": "Construido con Nuxt 4 para generación estática, GSAP 3 + ScrollTrigger para animaciones de scroll cinematográficas, Tailwind CSS para desarrollo rápido de 6 temas, y @nuxtjs/i18n para cambio fluido inglés/árabe con RTL completo.",
+        "features": ["20+ páginas, inicio, tienda, clases, entrenadores, horario", "6 temas, Dark, Light, Neon, Gold, Crimson, Emerald", "RTL árabe completo con i18n", "Animaciones GSAP ScrollTrigger", "Carrito, lista de deseos y checkout", "Calculadora BMI y planes de precios", "Totalmente estático, desplegable en CDN"],
+        "challenges": "Gestionar 6 sistemas de temas simultáneos con soporte RTL completo manteniendo las animaciones GSAP fluidas en todas las direcciones de layout y tamaños de pantalla.",
+        "results": "20+ páginas completamente animadas sin errores de layout en LTR y RTL. Efectos de scroll GSAP a 60fps en todos los dispositivos.",
+        "tags": ["Nuxt 4", "Vue 3", "TypeScript", "Tailwind CSS", "GSAP", "i18n"],
+        "color": "#f97316",
+        "liveUrl": "https://forge19.netlify.app/",
+        "githubUrl": "https://github.com/ahmed27698/gym-fitness"
+      },
+      {
+        "title": "Hospital SMS",
+        "subtitle": "Sistema de Gestión de Estándares Hospitalarios",
+        "description": "Una plataforma full-stack de gestión de estándares hospitalarios que soporta 300+ estándares de calidad y 1,200+ requisitos de acreditación, con soporte bilingüe árabe/inglés, acceso por roles y seguimiento de cumplimiento en tiempo real.",
+        "problem": "Los hospitales que gestionaban acreditación y cumplimiento de calidad dependían de hojas de cálculo fragmentadas y seguimiento manual, haciendo casi imposible monitorear cientos de estándares y su estado de finalización en tiempo real.",
+        "solution": "Construido con Next.js 16 y Prisma para una base full-stack robusta, Auth.js para autenticación segura basada en roles, y next-intl para i18n árabe/inglés fluido con soporte RTL completo, entregando un dashboard centralizado para seguimiento de estándares y gestión de acreditación.",
+        "features": ["Gestión de 300+ estándares de calidad", "Seguimiento de 1,200+ requisitos de acreditación", "Árabe e inglés con soporte RTL completo", "Autenticación Auth.js con acceso basado en roles", "Seguimiento en tiempo real del 85% de cumplimiento", "Dashboard de monitoreo de cumplimiento 24/7", "Prisma ORM con base de datos PostgreSQL", "Interfaz admin totalmente responsiva"],
+        "challenges": "Construir un sistema bilingüe donde el árabe RTL y el inglés LTR coexistan fluidamente manteniendo la integridad de los datos en cientos de estándares y registros de requisitos interconectados.",
+        "results": "Plataforma en vivo gestionando 300+ estándares y 1,200+ requisitos con una tasa de finalización del 85%, desplegada en hospital-sms.vercel.app con soporte bilingüe completo y control de acceso por roles.",
+        "tags": ["Next.js 16", "TypeScript", "Prisma", "Auth.js", "i18n", "PostgreSQL"],
+        "color": "#0ea5e9",
+        "liveUrl": "https://hospital-sms.vercel.app/en",
+        "githubUrl": "https://github.com/ahmed27698/hospital-sms"
+      },
+      {
+        "title": "NEXMART",
+        "subtitle": "Marketplace E-Commerce Full-Stack",
+        "description": "Un marketplace de compras multi-categoría con 12+ categorías de productos, ventas flash, autenticación de usuarios, carrito de compras y checkout seguro, construido con SvelteKit 5, Express 5 y NeonDB.",
+        "problem": "Construir una plataforma e-commerce full-stack escalable desde cero capaz de manejar múltiples categorías de productos, inventario en tiempo real, autenticación segura y una experiencia de compra fluida sin soluciones preconstruidas.",
+        "solution": "Construido con SvelteKit 5 para un frontend reactivo y ultrarrápido, Express 5 como backend con REST API limpia, y NeonDB (PostgreSQL serverless) para persistencia de datos escalable, todo integrado con un sistema completo de auth y carrito.",
+        "features": ["12+ categorías de productos (Electrónica, Gaming, Ropa, Libros, etc.)", "Ventas flash con temporizadores en tiempo real", "Carrito de compras y flujo de checkout", "Autenticación de usuario y gestión de cuenta", "Búsqueda de productos y filtros por categoría", "Lógica de envío gratis con umbral mínimo", "Gestión de productos para administrador", "Transacciones seguras con cifrado SSL 256-bit"],
+        "challenges": "Diseñar un frontend SvelteKit que se comunique fluidamente con una API Express separada manteniendo datos consistentes entre el estado del carrito, sesiones de auth e inventario de productos en una base de datos PostgreSQL serverless.",
+        "results": "Marketplace full-stack en vivo en Railway con stack SvelteKit + Express + NeonDB, soportando 12+ categorías con flujo completo de compra y pago.",
+        "tags": ["SvelteKit 5", "Express 5", "NeonDB", "TypeScript", "PostgreSQL"],
+        "color": "#8b5cf6",
+        "liveUrl": "https://nexmart-production-7b36.up.railway.app/",
+        "githubUrl": "https://github.com/ahmed27698/nexmart"
+      },
+      {
+        "title": "TravelAI",
+        "subtitle": "Plataforma de Viajes Inteligente con IA",
+        "description": "Una plataforma inteligente de planificación de viajes con itinerarios generados por IA, reserva de vuelos y hoteles, descubrimiento de destinos y soporte multilingüe en 7 idiomas, impulsada por ASP.NET Core.",
+        "problem": "Los viajeros pasan horas investigando destinos, comparando vuelos y hoteles y creando itinerarios manualmente. No existía una plataforma que combinara planificación inteligente con capacidades de reserva completa en múltiples idiomas.",
+        "solution": "Construido con ASP.NET Core como base backend, integrando generación de itinerarios por IA, agregación de vuelos y hoteles, e interfaz multilingüe en 7 idiomas (inglés, árabe, francés, español, chino, ruso, turco) con niveles de suscripción.",
+        "features": ["Itinerarios de viaje personalizados con IA", "Reserva de vuelos, hoteles, autos y traslados", "7+ destinos destacados para explorar", "Actividades curadas (aventura, cultural, gastronomía, museos)", "Interfaz multilingüe en 7 idiomas", "Chat AI assistant (plan premium)", "Planes gratuito y premium ($19/mes)", "Soporte 24/7"],
+        "challenges": "Integrar la generación de itinerarios por IA con datos de reserva en vivo manteniendo una experiencia multilingüe coherente en 7 idiomas y gestionando características de suscripción de forma segura.",
+        "results": "Plataforma de viajes en vivo en Railway soportando 7 idiomas, planificación de itinerarios con IA y flujo completo de reserva de vuelos/hoteles con gestión de suscripciones escalonadas.",
+        "tags": ["ASP.NET Core", "C#", "AI Integration", "i18n", "REST API"],
+        "color": "#06b6d4",
+        "liveUrl": "https://travelai-production-feef.up.railway.app/",
+        "githubUrl": "https://github.com/ahmed27698/TravelAI"
+      },
+      {
+        "title": "Eato",
+        "subtitle": "Sitio Web de Restaurante Fine Dining",
+        "description": "Un sitio web de alta cocina premium con exploración de menú, reservas de mesa, perfiles de chefs, galería de fotos, blog y reseñas de clientes, construido con SvelteKit para una experiencia moderna y rápida.",
+        "problem": "Un restaurante de alta cocina necesitaba una presencia digital premium que mostrara su calidad Michelin, permitiera reservas de mesa, presentara el menú y el equipo, y fidelizara clientes con blog y eventos.",
+        "solution": "Creado con SvelteKit para transiciones de página reactivas y ultrarrápidas, con sistema completo de reservas, menú curado, perfiles de chefs, galería de imágenes y blog, envuelto en un diseño visual elegante de alto nivel.",
+        "features": ["Sistema de reserva de mesas online", "Menú completo con categorías", "Perfiles de chefs y equipo de cocina", "Galería con platos y ambiente del restaurante", "Blog con recetas y consejos culinarios", "Testimonios y reseñas de clientes", "Sección de eventos privados", "Newsletter y gestión de cuenta"],
+        "challenges": "Entregar una experiencia visual premium y pixel-perfect manteniendo la reactividad de SvelteKit fluida en secciones interactivas complejas como el formulario de reserva, filtrado de menú y galería.",
+        "results": "Elegante sitio web de restaurante en vivo en Vercel con flujo completo de reservas, menú curado y experiencia visual refinada digna de una marca de alta cocina.",
+        "tags": ["SvelteKit", "Svelte 5", "Tailwind CSS", "JavaScript"],
+        "color": "#f43f5e",
+        "liveUrl": "https://eato-kappa.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/eato"
+      },
+      {
+        "title": "Pizzeria",
+        "subtitle": "Plataforma de Pedidos de Pizza con AI Chatbot",
+        "description": "Una plataforma full-stack de pedidos de pizza con 50+ variedades, constructor personalizado, seguimiento en tiempo real, programa de fidelización y chatbot Groq AI integrado, construida con Next.js 16 y Prisma.",
+        "problem": "Los restaurantes de pizza necesitaban una experiencia de pedido digital moderna más allá de los menús básicos, capaz de manejar pedidos personalizados, seguimiento de entrega en tiempo real, programas de fidelización y soporte AI en una sola plataforma.",
+        "solution": "Construido con Next.js 16 App Router para rendimiento SSR, Prisma 7 para operaciones de base de datos type-safe en NeonDB, NextAuth v5 para autenticación segura, y chatbot Groq AI para soporte inteligente al cliente.",
+        "features": ["50+ variedades de pizza con descripciones detalladas", "Constructor de pizza personalizado interactivo", "Seguimiento de pedido en tiempo real (del horno a la puerta)", "Programa de fidelización (niveles Bronze/Silver/Gold)", "Chatbot Groq AI para soporte 24/7", "Autenticación NextAuth v5", "Prisma 7 ORM con NeonDB", "Garantía de entrega en 30 minutos"],
+        "challenges": "Integrar seguimiento de pedidos en tiempo real con chatbot Groq AI en vivo manteniendo el flujo de datos de Next.js App Router consistente entre componentes de servidor y cliente con stack Prisma + NeonDB.",
+        "results": "Plataforma de pizza en vivo en Vercel gestionando pedidos completos desde el constructor personalizado hasta el seguimiento en tiempo real, con soporte chatbot AI y programa de fidelización escalonado.",
+        "tags": ["Next.js 16", "Prisma 7", "NextAuth v5", "NeonDB", "Groq AI", "TypeScript"],
+        "color": "#ef4444",
+        "liveUrl": "https://pizzeria-ten-phi.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/pizzeria"
+      },
+      {
+        "title": "Estaein",
+        "subtitle": "Plataforma Inmobiliaria",
+        "description": "Una plataforma inmobiliaria moderna construida con Angular 21 y Tailwind CSS v4, con listados de propiedades, búsqueda y filtros, páginas de detalle y formularios de contacto, implementada pixel-perfect desde diseños Figma.",
+        "problem": "Un cliente inmobiliario necesitaba una presencia web moderna y pixel-perfect que coincidiera fielmente con sus diseños Figma mientras entregaba navegación interactiva rápida y funcionalidades de captación de leads.",
+        "solution": "Implementado pixel-perfect desde exportaciones PNG de Figma usando la reactividad basada en Signals de Angular 21 y el nuevo motor de Tailwind CSS v4, entregando un frontend de componentes de alto rendimiento con flujos de búsqueda y consulta fluidos.",
+        "features": ["Listados de propiedades con búsqueda y filtros", "Páginas de detalle con galerías de fotos", "Formularios de contacto y consulta", "Gestión de estado con Signals de Angular 21", "Sistema de diseño Tailwind CSS v4", "Implementación Figma-to-code pixel-perfect", "Totalmente responsivo en todos los tamaños de pantalla"],
+        "challenges": "Lograr fidelidad pixel-perfect desde exportaciones PNG de Figma en Angular 21 mientras se adaptaba al nuevo motor de Tailwind CSS v4 y cambios en clases utilitarias sin desviación de diseño.",
+        "results": "Plataforma inmobiliaria en vivo en Vercel que coincide fielmente con los diseños Figma originales, entregando una experiencia de navegación de propiedades pulida con la arquitectura moderna de Angular 21.",
+        "tags": ["Angular 21", "TypeScript", "Tailwind CSS v4", "Figma-to-Code"],
+        "color": "#6366f1",
+        "liveUrl": "https://estaein-five.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/estaein"
+      },
+      {
+        "title": "Maison Dorée",
+        "subtitle": "Sitio Web de Panadería Artesanal Premium",
+        "description": "Un sitio web de panadería artesanal de lujo para Maison Dorée con 26 páginas bellamente animadas construidas con Vue 3, Vite, Tailwind CSS v4 y GSAP, ofreciendo una experiencia de marca cinematográfica y de alta gama.",
+        "problem": "Una marca de panadería premium necesitaba una presencia digital que igualara la calidad y artesanía de sus productos, con animaciones ricas, identidad visual refinada y experiencia completa de contenido en 26 páginas.",
+        "solution": "Creado con Vue 3 para arquitectura de componentes reactiva, Vite para builds ultrarrápidos, Tailwind CSS v4 para un sistema de diseño de lujo personalizado, y GSAP para animaciones cinematográficas de scroll y transiciones de página, entregando 26 páginas pulidas tan premium como la marca.",
+        "features": ["26 páginas completamente animadas", "Animaciones de scroll GSAP y transiciones de página", "Showcase de productos y pedidos", "Páginas de historia y equipo de la panadería", "Secciones de eventos y catering", "Blog de recetas y especiales de temporada", "Sistema de contacto y reservas", "Tokens de diseño personalizados con Tailwind CSS v4"],
+        "challenges": "Coordinar animaciones GSAP activadas por scroll en 26 páginas en Vue 3 manteniendo rendimiento fluido a 60fps y el nuevo motor de Tailwind CSS v4 sincronizado con la identidad visual de lujo.",
+        "results": "Sitio premium de panadería en vivo en Vercel con 26 páginas animadas, efectos de scroll GSAP y una experiencia visual lujosa que eleva la marca Maison Dorée.",
+        "tags": ["Vue 3", "Vite", "Tailwind CSS v4", "GSAP", "TypeScript"],
+        "color": "#d97706",
+        "liveUrl": "https://bakery-luxe.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/bakery-luxe"
+      },
+      {
+        "title": "NiceAdmin",
+        "subtitle": "Template de Dashboard Administrativo",
+        "description": "Un template de dashboard administrativo completo basado en Bootstrap con métricas en tiempo real, gráficos interactivos (Chart.js, ApexCharts, ECharts), seguimiento de actividad y biblioteca completa de componentes UI.",
+        "problem": "Los desarrolladores y equipos necesitaban un template de dashboard administrativo listo para usar, visualmente pulido, que cubriera todos los patrones UI esenciales, gráficos, tablas, formularios, modales, sin empezar desde cero.",
+        "solution": "Construido sobre Bootstrap 5 con un rico conjunto de componentes, integrando Chart.js, ApexCharts y ECharts para visualización de datos, más Bootstrap Icons, Remix Icons y Box Icons, todo organizado en un layout admin limpio y navegable.",
+        "features": ["Métricas de ventas e ingresos en tiempo real", "Gráficos interactivos: Chart.js, ApexCharts, ECharts", "Seguimiento de actividades recientes y ventas", "Gestión de perfil de usuario", "Biblioteca completa de componentes UI (alertas, modales, formularios, tablas)", "Múltiples sets de iconos (Bootstrap, Remix, Box Icons)", "Layout admin responsivo", "Páginas: Dashboard, Gráficos, Tablas, Formularios y más"],
+        "challenges": "Integrar tres bibliotecas de gráficos separadas (Chart.js, ApexCharts, ECharts) junto con múltiples sistemas de iconos sin degradación de rendimiento ni conflictos de estilos en un layout basado en Bootstrap.",
+        "results": "Dashboard administrativo en vivo en Vercel con biblioteca completa de componentes UI, gráficos multi-librería e interfaz administrativa completamente navegable.",
+        "tags": ["Bootstrap 5", "Chart.js", "ApexCharts", "ECharts", "JavaScript"],
+        "color": "#3b82f6",
+        "liveUrl": "https://nice-admin-seven.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/Nice-Admin"
+      },
+      {
+        "title": "IL Landing",
+        "subtitle": "Landing Page de Empresa",
+        "description": "Una landing page empresarial profesional que presenta servicios, equipo y propuestas de valor, construida con JavaScript vanilla para una presencia web ligera, rápida y limpia.",
+        "problem": "Una empresa necesitaba una landing page web limpia y profesional para presentar sus servicios, equipo e historia en un diseño estructurado y orientado a conversiones sin overhead de framework.",
+        "solution": "Desarrollada como una landing page ligera con JavaScript puro sin dependencias de framework, enfocándose en tiempos de carga rápidos, jerarquía visual limpia y llamadas a la acción claras para captación de leads empresariales.",
+        "features": ["Sección de descripción general y misión de la empresa", "Showcase de servicios y ofertas", "Perfiles del equipo y liderazgo", "Sección de contacto y consulta", "Ligero, sin overhead de framework", "Diseño totalmente responsivo"],
+        "challenges": "Lograr un diseño profesional y pulido usando solo JavaScript vanilla, dependiendo de animaciones CSS limpias y técnicas de layout en lugar de utilidades de frameworks.",
+        "results": "Landing page de empresa en vivo en Vercel con layout profesional limpio y tiempos de carga rápidos.",
+        "tags": ["JavaScript", "HTML5", "CSS3", "Responsive Design"],
+        "color": "#14b8a6",
+        "liveUrl": "https://il-anding.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/IL-anding"
+      },
+      {
+        "title": "LandWind",
+        "subtitle": "Template de Landing Page SaaS",
+        "description": "Una elegante plantilla de landing page estilo SaaS construida con JavaScript vanilla, con sección hero moderna, highlights de características, planes de precios, testimonios y CTAs bien posicionados.",
+        "problem": "Los productos SaaS y startups necesitan landing pages pulidas y optimizadas para conversión que comuniquen valor rápidamente, sin la complejidad de un framework completo.",
+        "solution": "Creada como una landing page limpia y de carga rápida con JavaScript vanilla, enfocándose en sección hero moderna, highlights de características, testimonios, niveles de precios y CTAs estratégicos, sin dependencias de framework.",
+        "features": ["Sección hero moderna con CTA claro", "Secciones de highlights y beneficios", "Planes y niveles de precios", "Testimonios y prueba social", "Sección de FAQ", "Responsivo en todos los tamaños de pantalla", "Ligero, sin dependencias de framework"],
+        "challenges": "Crear una estética de landing page SaaS moderna y visualmente atractiva usando solo JavaScript y CSS vanilla, compitiendo con páginas construidas con frameworks en diseño y rendimiento.",
+        "results": "Landing page en vivo en Vercel con estética SaaS limpia, tiempos de carga rápidos y diseño completo orientado a conversión.",
+        "tags": ["JavaScript", "HTML5", "CSS3", "Responsive Design"],
+        "color": "#22c55e",
+        "liveUrl": "https://land-wind-alpha.vercel.app/",
+        "githubUrl": "https://github.com/ahmed27698/LandWind"
+      }
+    ]
+  },
+  "ai": {
+    "title": "Pregunta al AI de Ahmed",
+    "subtitle": "¿Tienes preguntas? Obtén respuestas instantáneas sobre mi trabajo, habilidades y disponibilidad.",
+    "placeholder": "Pregunta cualquier cosa sobre Ahmed...",
+    "send": "Enviar",
+    "suggestions": [
+      "¿Qué tecnologías usa Ahmed?",
+      "Cuéntame sobre sus proyectos",
+      "¿Está Ahmed disponible para freelance?",
+      "¿Cuál es su experiencia con React?"
+    ],
+    "thinking": "Pensando...",
+    "greeting": "¡Hola! Soy el asistente de IA de Ahmed. Pregúntame cualquier cosa sobre sus habilidades, proyectos o disponibilidad. ¡Estoy aquí para ayudar!"
+  },
+  "contact": {
+    "title": "Construyamos Algo",
+    "subtitle": "¿Listo para empezar un proyecto? Me encantaría saber sobre lo que estás construyendo.",
+    "name": "Tu Nombre",
+    "email": "Tu Email",
+    "message": "Cuéntame sobre tu proyecto...",
+    "send": "Enviar Mensaje",
+    "or": "O contáctame en",
+    "available": "Actualmente disponible para nuevos proyectos"
+  },
+  "footer": {
+    "built": "Construido con React y Framer Motion",
+    "rights": "Todos los derechos reservados"
+  },
+  "theme": {
+    "title": "Elegir Tema",
+    "light": "Claro",
+    "dark": "Oscuro"
+  }
+}
