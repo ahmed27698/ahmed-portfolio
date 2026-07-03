@@ -103,6 +103,19 @@
     "view_github": "GitHub",
     "items": [
       {
+        "title": "Marbella Home",
+        "subtitle": "Bilingual Furniture Marketplace",
+        "description": "A full bilingual (Arabic/English) furniture and home marketplace with 77 product categories, a complete shopping experience, and a full-featured admin dashboard with real photo uploads to Cloudinary.",
+        "problem": "A furniture retailer needed more than a storefront, a real marketplace with a working admin backend for managing products, categories, orders, and customers, fully bilingual with proper Arabic RTL support from day one.",
+        "solution": "Built with Next.js 16 and Prisma 7 on Neon Postgres, Auth.js v5 for credentials and Google sign-in, Cloudinary for real image uploads, and next-intl for seamless English/Arabic switching with full RTL support across every page.",
+        "features": ["77 product categories with browsing, filters, and sorting", "Cart, checkout, and order history", "Wishlist, product comparison, and search with suggestions", "Full admin dashboard: products, categories, orders, customers, coupons, inventory, reviews", "Real photo uploads to Cloudinary for products and categories", "Google OAuth + email/password auth with role-based admin access", "Full Arabic RTL support with next-intl", "SEO structured data, security headers, and accessibility work"],
+        "challenges": "Wiring a real Cloudinary upload pipeline into the admin panel and keeping imagery, RTL layouts, and role-based permissions consistent across a 77-category catalog.",
+        "results": "Live bilingual marketplace with a fully working admin back office, real image uploads, and a complete e-commerce flow from browsing to checkout.",
+        "tags": ["Next.js 16", "Prisma 7", "Auth.js", "Cloudinary", "next-intl", "PostgreSQL"],
+        "color": "#0f766e",
+        "liveUrl": "https://marbella-home-one.vercel.app/en"
+      },
+      {
         "title": "Proccoli",
         "subtitle": "Organic Food E-Commerce",
         "description": "A fully-featured organic food e-commerce platform with product catalog, shopping cart, Google authentication, wishlist, hot-deals countdown timer, and a complete admin dashboard.",

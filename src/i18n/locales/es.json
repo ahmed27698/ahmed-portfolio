@@ -55,6 +55,19 @@
     "view_github": "GitHub",
     "items": [
       {
+        "title": "Marbella Home",
+        "subtitle": "Marketplace de Muebles Bilingüe",
+        "description": "Un marketplace de muebles y hogar completamente bilingüe (árabe/inglés) con 77 categorías de productos, una experiencia de compra completa, y un panel de administración con carga real de fotos en Cloudinary.",
+        "problem": "Un vendedor de muebles necesitaba algo más que un escaparate: un marketplace real con un panel de administración funcional para gestionar productos, categorías, pedidos y clientes, totalmente bilingüe con soporte RTL en árabe desde el primer día.",
+        "solution": "Construido con Next.js 16 y Prisma 7 sobre Neon Postgres, Auth.js v5 para autenticación por credenciales y Google, Cloudinary para carga real de imágenes, y next-intl para un cambio fluido entre inglés y árabe con soporte RTL completo en cada página.",
+        "features": ["77 categorías de productos con navegación, filtros y ordenamiento", "Carrito, checkout e historial de pedidos", "Lista de deseos, comparación de productos y búsqueda con sugerencias", "Panel de administración completo: productos, categorías, pedidos, clientes, cupones, inventario, reseñas", "Carga real de fotos a Cloudinary para productos y categorías", "Autenticación Google + email/contraseña con acceso admin basado en roles", "Soporte RTL completo en árabe con next-intl", "Datos estructurados SEO, cabeceras de seguridad y accesibilidad"],
+        "challenges": "Integrar un flujo real de carga de imágenes a Cloudinary en el panel de administración manteniendo consistentes las imágenes, los diseños RTL y los permisos basados en roles en un catálogo de 77 categorías.",
+        "results": "Marketplace bilingüe en vivo con un panel de administración completamente funcional, carga real de imágenes, y un flujo de comercio electrónico completo desde la navegación hasta el checkout.",
+        "tags": ["Next.js 16", "Prisma 7", "Auth.js", "Cloudinary", "next-intl", "PostgreSQL"],
+        "color": "#0f766e",
+        "liveUrl": "https://marbella-home-one.vercel.app/en"
+      },
+      {
         "title": "Proccoli",
         "subtitle": "E-Commerce de Alimentos Orgánicos",
         "description": "Una plataforma de comercio electrónico completa para alimentos orgánicos con catálogo de productos, carrito, autenticación Google, lista de deseos, temporizador de ofertas y panel de administración completo.",

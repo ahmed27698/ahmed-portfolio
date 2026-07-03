@@ -2,10 +2,11 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence, useMotionValue, useSpring } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { useInView } from 'react-intersection-observer'
-import { ExternalLink, Github, X, CheckCircle, Target, Lightbulb, TrendingUp, ShoppingBag, KeyRound, Activity, ClipboardList, Store, Plane, Utensils, Pizza, Building2, Cake, LayoutDashboard, Building, Wind } from 'lucide-react'
+import { ExternalLink, Github, X, CheckCircle, Target, Lightbulb, TrendingUp, ShoppingBag, KeyRound, Activity, ClipboardList, Store, Plane, Utensils, Pizza, Building2, Cake, LayoutDashboard, Building, Wind, Sofa } from 'lucide-react'
 
 function ProjectIcon({ title, color }: { title: string; color: string }) {
   const size = 48
+  if (title === 'Marbella Home') return <Sofa size={size} color={color} />
   if (title === 'Proccoli') return <ShoppingBag size={size} color={color} />
   if (title === 'APEX FITNESS') return <Activity size={size} color={color} />
   if (title === 'Hospital SMS') return <ClipboardList size={size} color={color} />
